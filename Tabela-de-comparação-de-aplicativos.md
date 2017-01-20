@@ -1,12 +1,12 @@
 ## Sites para comparação
 
-    http://fooplot.com/
-    https://www.geogebra.org/graphing
-    https://plot.ly/
-    https://graphsketch.com/
-    https://www.wolframalpha.com/input/?i=plot+x^3+-+6x^2+%2B+4x+%2B+12&lk=3
-    http://www.webmath.com/plot.html
-    http://www.intmath.com/functions-and-graphs/graphs-using-svg.php
+    [http://fooplot.com/](http://fooplot.com/)
+    [https://www.geogebra.org/graphing](https://www.geogebra.org/graphing)
+    [https://plot.ly/](https://plot.ly/)
+    [https://graphsketch.com/](https://graphsketch.com/)
+    [https://www.wolframalpha.com/input/?i=plot+x^3+-+6x^2+%2B+4x+%2B+12&lk=3](https://www.wolframalpha.com/input/?i=plot+x^3+-+6x^2+%2B+4x+%2B+12&lk=3)
+    [http://www.webmath.com/plot.html](http://www.webmath.com/plot.html)
+    [http://www.intmath.com/functions-and-graphs/graphs-using-svg.php](http://www.intmath.com/functions-and-graphs/graphs-using-svg.php)
 
 ## O que comprar?
 
