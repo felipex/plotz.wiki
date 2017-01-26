@@ -6,6 +6,6 @@
 
 Método ITERA
 
-[http://nte.ufabc.edu.br/cursos-internos/ntme/wp-content/uploads/2015/09/FundamentosEaD_Unidade6.pdf](volume 1)
+[volume 1](http://nte.ufabc.edu.br/cursos-internos/ntme/wp-content/uploads/2015/09/FundamentosEaD_Unidade6.pdf)
 
-[http://pesquisa.ufabc.edu.br/intera/wp-content/uploads/2015/12/objetos-de-aprendizagem-v2.pdf](volume 2)
+[volume 2](http://pesquisa.ufabc.edu.br/intera/wp-content/uploads/2015/12/objetos-de-aprendizagem-v2.pdf)
