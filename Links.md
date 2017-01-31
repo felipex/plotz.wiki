@@ -4,6 +4,8 @@
 
 [http://proec.ufabc.edu.br/uab/metdesOA/](http://proec.ufabc.edu.br/uab/metdesOA/)
 
+http://www.quickmath.com/webMathematica3/quickmath/graphs/equations/basic.jsp
+
 Método ITERA
 
 [volume 1](http://nte.ufabc.edu.br/cursos-internos/ntme/wp-content/uploads/2015/09/FundamentosEaD_Unidade6.pdf)
